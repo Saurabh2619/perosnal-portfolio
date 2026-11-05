@@ -3,7 +3,7 @@ export const FEATURED_PROJECTS = [
     id: 'tensorshield',
     name: 'TensorShield',
     description: 'Multi-Tenant Cloud Security Platform. Deployed and operated on Google Cloud, migrating from AWS EC2. Built self-serve connector onboarding with per-platform issue dashboards.',
-    image: '/projects/tensorshield.png',
+    image: '/projects/tensorshield-new.png',
     link: 'https://tensorshield.in/',
     tags: ['GCP', 'Go', 'Next.js', 'Docker', 'Security'],
     featured: true,
